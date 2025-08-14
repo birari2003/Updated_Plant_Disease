@@ -1,0 +1,7 @@
+Flask
+gunicorn
+flask-cors
+tensorflow
+numpy
+opencv-python-headless
+
